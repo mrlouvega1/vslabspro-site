@@ -1,0 +1,46 @@
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Vega Sound Labs Pro</title>
+        <item>
+            <title>0.6.2</title>
+            <pubDate>Sun, 29 Nov 2026 16:17:22 -0700</pubDate>
+            <link>https://vslabspro.com</link>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink sparkle:edSignature="aiSB+ihEnCvETyCwHSv73JHi9iDWuskdLGwqtHOG2b/eSi9A5bW++8aMkp+DxaIig5ZK0tuizOAKTMQVy/nuCg==" sparkle:length="328">https://vslabspro.com/updates/notes/VegaSoundLabsPro-0.6.2.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/mrlouvega1/Vega-Sound-Labs-Releases/releases/download/v0.6.2/VegaSoundLabsPro-0.6.2.zip" length="12547473" type="application/octet-stream" sparkle:edSignature="2cVnwr66atgcCsYTpEGjps7oAI/MBhQG/MI0NGNBtE3fVxLwEnMopPLTrxrQ6JJc6ksUaLgNu9DnLyvuNuMbAg=="/>
+        </item>
+        <item>
+            <title>0.6.1</title>
+            <pubDate>Sun, 29 Nov 2026 15:45:07 -0700</pubDate>
+            <link>https://vslabspro.com</link>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink sparkle:edSignature="z6RmVkg+3ZTIWjNHGbmKI3iM1/UVeQwsp+cC8BZDVJzgz4r8OmnDjPjy96DMzQeCSdM3M2s+4lvP56tF/ROTDg==" sparkle:length="402">https://vslabspro.com/updates/notes/VegaSoundLabsPro-0.6.1.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/mrlouvega1/Vega-Sound-Labs-Releases/releases/download/v0.6.1/VegaSoundLabsPro-0.6.1.zip" length="12547350" type="application/octet-stream" sparkle:edSignature="aYpu2XwBrFq3D17NYQq+9/AcROPhfZJfgBHkd/oTda8+re/p4sDMGUe1xN1OBZlqTBRDdLdR5P9Te4i1Hs5hAQ=="/>
+        </item>
+        <item>
+            <title>0.6.0</title>
+            <pubDate>Sat, 28 Nov 2026 22:12:32 -0700</pubDate>
+            <link>https://vslabspro.com</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink sparkle:edSignature="5x8UiT744MeZO+KrhTX7D8ORmPq3Zgv29DBiOeEyMh/7PbXmtxi1fPMLB5UjVN1DDq0n9CieedXb3mOt+TtLBg==" sparkle:length="429">https://vslabspro.com/updates/notes/VegaSoundLabsPro-0.6.0.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/mrlouvega1/Vega-Sound-Labs-Releases/releases/download/v0.6.0/VegaSoundLabsPro-0.6.0.zip" length="12547346" type="application/octet-stream" sparkle:edSignature="d/dageisCMUrXLObWyI5V+V8/coTyYRshYAvMnRcNHvT37+eBUKt3zOjm/EPkqClqMTHObyNgNsPzeoAMdo6BA=="/>
+        </item>
+    </channel>
+</rss>
+<!-- sparkle-signatures:
+edSignature: n85mOaXF7TeJJuOFg6cAvpLIRsnsRwDjpFxhpcj3cf/QF7Y9KynytLhnWSIzas0TU46OgXXg0jQFDCZKtMgODg==
+length: 3483
+-->
