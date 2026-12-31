@@ -6,6 +6,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Vega Sound Labs Pro</title>
         <item>
+            <title>0.9.4</title>
+            <pubDate>Wed, 30 Dec 2026 23:08:37 -0500</pubDate>
+            <link>https://vslabspro.com</link>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>0.9.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink sparkle:edSignature="KEUN2L7CAL0ix4xOkYNp1P9rcvIhAq4ESu72CUyaEW9s0Ie4Ur/pP+yhiWkwQo9rXhw1Cs4R6Go6LpzSbtqXDA==" sparkle:length="651">https://vslabspro.com/updates/notes/VegaSoundLabsPro-0.9.4.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/mrlouvega1/Vega-Sound-Labs-Releases/releases/download/v0.9.4/VegaSoundLabsPro-0.9.4.zip" length="92692568" type="application/octet-stream" sparkle:edSignature="Cqn8uv5lmridQs75TeeNUo4zHSdzGkWHqSunCrGl5AubV5xpg0KtXv7yr9aHVq+fVc73iblQrkHGqJo4r3sfBQ=="/>
+        </item>
+        <item>
             <title>0.9.3</title>
             <pubDate>Wed, 30 Dec 2026 18:11:03 -0500</pubDate>
             <link>https://vslabspro.com</link>
@@ -140,6 +151,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: DL+rscHedeUnflM/d1hscW9KGvC1h9OG3Iu+YnUSXmZbnuQDPLNela4G185yxcEDJ8R26yzCbhBrDmbiMGLWDA==
-length: 12614
+edSignature: ed+Hh02yX3Of+/L7ucSm0+R1U4SnoPSJUUaSr/rzoCxxFp8r1wQnLzNT/XEZ7T2VO6qQewQrdnQU3e61xFEvDg==
+length: 13628
 -->
